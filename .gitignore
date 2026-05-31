@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+uploads/*
+!uploads/.gitkeep
+
+smartjobportal-frontend/node_modules/
+
+*.log
